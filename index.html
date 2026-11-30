@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>IO Coaching – Klarheit für den nächsten Schritt</title>
 <meta name="description" content="IO Coaching: Systemisches Einzelcoaching für Menschen, die sich beruflich oder persönlich neu ausrichten wollen. Kostenloses Erstgespräch.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
 :root{
   --bg:#F2F5F4; --ink:#12262B; --muted:#4B5F64; --accent:#1F6F78; --accent-dark:#185861; --gold:#E9B949; --line:#C9D4D3; --white:#fff;
@@ -22,10 +26,14 @@ p{max-width:62ch}
 
 header{padding:1.25rem 0}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem}
-.logo{display:flex;align-items:center;gap:.6rem;font-family:var(--head);font-weight:800;font-size:1.25rem;text-decoration:none}
-.mark{display:inline-flex;align-items:center;gap:.22rem}
-.mark i{display:block;width:.42rem;height:1.5rem;background:var(--ink);border-radius:.2rem}
-.mark b{display:block;width:1.5rem;height:1.5rem;border:.42rem solid var(--accent);border-radius:50%}
+.logo{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:1rem;row-gap:.35rem;font-family:var(--head);color:var(--ink);text-decoration:none}
+.logo-row{display:flex;align-items:baseline;gap:.42em;font-size:1.55rem;font-weight:700;line-height:1;letter-spacing:-.01em}
+.mark{display:inline-flex;align-items:flex-end;gap:.105em;height:.72em}
+.mark i{display:block;width:.2em;height:.72em;background:var(--ink);border-radius:.1em}
+.mark b{position:relative;display:block;width:.72em;height:.72em;border:.2em solid var(--accent);border-radius:50%}
+.mark b::after{content:"";position:absolute;left:50%;top:50%;width:.13em;height:.13em;margin:-.065em 0 0 -.065em;background:var(--gold);border-radius:50%}
+.logo-sub{font-family:var(--body);font-weight:500;font-size:.9rem;letter-spacing:.01em;color:var(--muted);line-height:1.1;padding:.3em 0 .3em 1rem;border-left:1px solid var(--line)}
+@media(max-width:24rem){.logo-sub{padding-left:0;border-left:0}}
 nav a{margin-left:1.5rem;text-decoration:none;font-weight:500;color:var(--muted)}
 nav a:hover{color:var(--ink)}
 
@@ -174,7 +182,7 @@ img,svg{max-width:100%}
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="IO Coaching, Startseite"><span class="mark" aria-hidden="true"><i></i><b></b></span>Coaching</a>
+    <a class="logo" href="#top" aria-label="IO Coaching, Ismail Özcamur, Startseite"><span class="logo-row"><span class="mark" aria-hidden="true"><i></i><b></b></span><span class="logo-word">Coaching</span></span><small class="logo-sub">Ismail Özcamur</small></a>
     <nav aria-label="Hauptnavigation">
       <a href="#angebot" data-umami-event="Navigation: angebot">Angebot</a>
       <a href="#systemisch" data-umami-event="Navigation: systemisch">Systemisch</a>
@@ -421,7 +429,7 @@ img,svg{max-width:100%}
 <footer>
   <div class="wrap">
     <span>© 2026 IO Coaching</span>
-    <span><a href="impressum.html" data-umami-event="Klick: Impressum">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
+    <span><a href="impressum.html" data-umami-event="Klick: Impressum">Impressum</a><a href="datenschutz.html" data-umami-event="Klick: Datenschutz">Datenschutz</a></span>
   </div>
 </footer>
 
