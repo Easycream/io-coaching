@@ -72,6 +72,15 @@ section h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:2rem}
 .contact .btn.primary{background:var(--gold);border-color:var(--gold);color:var(--ink)}
 .contact .btn.primary:hover{background:var(--white);border-color:var(--white);color:var(--ink)}
 .contact .mail{display:block;margin-top:1.2rem;color:var(--white)}
+.hint{margin-top:1.1rem;font-size:.92rem;color:var(--muted);max-width:46ch}
+.hint .addr{font-weight:600;color:var(--ink);white-space:nowrap;-webkit-user-select:all;user-select:all}
+.contact .hint{margin-top:1rem;color:#B9CBCB}
+.contact .hint .addr{color:var(--white)}
+.mailtext{margin-top:1.25rem;max-width:34rem;text-align:left}
+.mailtext summary{cursor:pointer;font-weight:600;color:var(--white);padding:.5rem 0}
+.mailtext pre{white-space:pre-wrap;font-family:var(--body);font-size:.95rem;line-height:1.6;color:var(--white);background:rgba(255,255,255,.08);border-radius:.5rem;padding:1rem 1.1rem;margin-top:.5rem}
+.mailtext .copy{margin-top:.75rem;min-height:2.75rem;padding:.6rem 1.2rem;border:0;border-radius:.4rem;background:var(--gold);color:var(--ink);font:600 1rem var(--body);cursor:pointer}
+.mailtext .copy:hover{background:var(--white)}
 footer{padding:2rem 0;font-size:.95rem;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
 footer a{margin-left:1.2rem}
@@ -231,9 +240,10 @@ img,svg{max-width:100%}
         <h1>Klarheit für den nächsten Schritt.</h1>
         <p class="lead">Systemisches Einzelcoaching für Menschen, die sich beruflich oder persönlich neu ausrichten wollen. Du bringst die Fragen mit, gemeinsam entwickeln wir deine Antworten.</p>
         <div class="btns">
-          <a class="btn primary" href="#kontakt" data-umami-event="Klick: Erstgespräch (Hero)">Kostenloses Erstgespräch buchen</a>
+          <a class="btn primary" href="mailto:Ismail%20%C3%96zcamur%20%3Cinfo@io-coaching.io%3E?subject=Kostenloses%20Erstgespr%C3%A4ch%20buchen&amp;body=Hallo%20Ismail%2C%0D%0A%0D%0Aich%20m%C3%B6chte%20gern%20ein%20kostenloses%20Erstgespr%C3%A4ch%20buchen.%0D%0A%0D%0AMeine%20Daten%3A%0D%0AVorname%3A%20%0D%0ANachname%3A%20%0D%0ATelefonnummer%3A%20%0D%0AE-Mail-Adresse%3A%20%0D%0A%0D%0AViele%20Gr%C3%BC%C3%9Fe%0D%0A%0D%0A" data-umami-event="Klick: Erstgespräch (Hero)">Kostenloses Erstgespräch buchen</a>
           <a class="btn ghost" href="#angebot" data-umami-event="Klick: Angebot ansehen">Angebot ansehen</a>
         </div>
+        <p class="hint">Öffnet sich dein E-Mail-Programm nicht? Schreib einfach an <span class="addr">info@io-coaching.io</span> und nenne mir Vor- und Nachname, Telefonnummer und E-Mail-Adresse. Den fertigen Mailtext findest du auch <a href="#kontakt">im Kontaktbereich</a>.</p>
       </div>
       <svg class="path" viewBox="0 0 440 400" role="img" aria-label="Ein Weg führt vom Punkt „Jetzt“ über die Stationen „Klarheit“ und „Plan“ zum Ring „Ziel“">
         <g class="road">
@@ -473,9 +483,26 @@ img,svg{max-width:100%}
       <h2>Lass uns sprechen</h2>
       <p>Schreib mir kurz, worum es geht. Ich melde mich innerhalb von zwei Werktagen und schlage dir einen Termin für das Erstgespräch vor.</p>
       <div class="btns">
-        <a class="btn primary" data-umami-event="Klick: E-Mail schreiben (Button)" href="mailto:info@io-coaching.io?subject=Anfrage%20Erstgespr%C3%A4ch">E-Mail schreiben</a>
+        <a class="btn primary" data-umami-event="Klick: E-Mail schreiben (Button)" href="mailto:Ismail%20%C3%96zcamur%20%3Cinfo@io-coaching.io%3E?subject=Kostenloses%20Erstgespr%C3%A4ch%20buchen&amp;body=Hallo%20Ismail%2C%0D%0A%0D%0Aich%20m%C3%B6chte%20gern%20ein%20kostenloses%20Erstgespr%C3%A4ch%20buchen.%0D%0A%0D%0AMeine%20Daten%3A%0D%0AVorname%3A%20%0D%0ANachname%3A%20%0D%0ATelefonnummer%3A%20%0D%0AE-Mail-Adresse%3A%20%0D%0A%0D%0AViele%20Gr%C3%BC%C3%9Fe%0D%0A%0D%0A">E-Mail schreiben</a>
       </div>
-      <a class="mail" data-umami-event="Klick: E-Mail-Adresse" href="mailto:info@io-coaching.io">info@io-coaching.io</a>
+      <a class="mail" data-umami-event="Klick: E-Mail-Adresse" href="mailto:Ismail%20%C3%96zcamur%20%3Cinfo@io-coaching.io%3E?subject=Kostenloses%20Erstgespr%C3%A4ch%20buchen&amp;body=Hallo%20Ismail%2C%0D%0A%0D%0Aich%20m%C3%B6chte%20gern%20ein%20kostenloses%20Erstgespr%C3%A4ch%20buchen.%0D%0A%0D%0AMeine%20Daten%3A%0D%0AVorname%3A%20%0D%0ANachname%3A%20%0D%0ATelefonnummer%3A%20%0D%0AE-Mail-Adresse%3A%20%0D%0A%0D%0AViele%20Gr%C3%BC%C3%9Fe%0D%0A%0D%0A">info@io-coaching.io</a>
+      <p class="hint">Öffnet sich dein E-Mail-Programm nicht? Kopiere die Adresse und schreib mir mit Vor- und Nachname, Telefonnummer und E-Mail-Adresse.</p>
+      <details class="mailtext">
+        <summary>Mailtext zum Kopieren</summary>
+        <pre id="mailtext-pre">Hallo Ismail,
+
+ich möchte gern ein kostenloses Erstgespräch buchen.
+
+Meine Daten:
+Vorname: 
+Nachname: 
+Telefonnummer: 
+E-Mail-Adresse: 
+
+Viele Grüße
+</pre>
+        <button type="button" class="copy" id="mailtext-copy">Text kopieren</button>
+      </details>
     </div>
   </section>
 </main>
@@ -487,7 +514,7 @@ img,svg{max-width:100%}
   </div>
 </footer>
 
-<a class="mcta" href="#kontakt" data-umami-event="Klick: Erstgespräch (Handy-Leiste)">Kostenloses Erstgespräch</a>
+<a class="mcta" href="mailto:Ismail%20%C3%96zcamur%20%3Cinfo@io-coaching.io%3E?subject=Kostenloses%20Erstgespr%C3%A4ch%20buchen&amp;body=Hallo%20Ismail%2C%0D%0A%0D%0Aich%20m%C3%B6chte%20gern%20ein%20kostenloses%20Erstgespr%C3%A4ch%20buchen.%0D%0A%0D%0AMeine%20Daten%3A%0D%0AVorname%3A%20%0D%0ANachname%3A%20%0D%0ATelefonnummer%3A%20%0D%0AE-Mail-Adresse%3A%20%0D%0A%0D%0AViele%20Gr%C3%BC%C3%9Fe%0D%0A%0D%0A" data-umami-event="Klick: Erstgespräch (Handy-Leiste)">Kostenloses Erstgespräch</a>
 <script>
 (function(){var b=document.querySelector('.mcta'),k=document.getElementById('kontakt');
 if(b&&k&&'IntersectionObserver' in window){new IntersectionObserver(function(e){b.classList.toggle('hide',e[0].isIntersecting)},{threshold:.2}).observe(k)}})();
@@ -541,6 +568,12 @@ document.querySelectorAll('.rev').forEach(function(r){
   var w=r.querySelector('.who'),i=r.querySelector('.ini'),m=w&&w.textContent.match(/\p{L}/u);
   if(i&&m)i.textContent=m[0].toUpperCase();
 });
+</script>
+<script>
+(function(){var b=document.getElementById('mailtext-copy'),p=document.getElementById('mailtext-pre');if(!b||!p)return;
+b.addEventListener('click',function(){var t=p.textContent,done=function(){b.textContent='Kopiert ✓';setTimeout(function(){b.textContent='Text kopieren'},2000)};
+function fb(){var r=document.createRange();r.selectNodeContents(p);var s=window.getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy')&&done()}catch(e){}}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,fb)}else{fb()}});})();
 </script>
 </body>
 </html>
